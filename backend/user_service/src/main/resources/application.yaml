@@ -1,0 +1,22 @@
+server:
+  port: 8080
+
+logging:
+  level:
+    root: error
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: "*"
+spring:
+  main:
+    banner-mode: CONSOLE
+    lazy-initialization: true
+    web-application-type: SERVLET
+  application:
+    name: USER_SERVICE
+  profiles:
+    active:
+      - dev
